@@ -2,7 +2,7 @@
 
 **A lightweight SQLite and Postgres schema diff tool that emits forward and rollback SQL migrations without an ORM. For small apps and migration tests that need reversible migrations outside Prisma or Drizzle.**
 
-<!-- THE PROBLEM: 2-3 concrete lines on the annoying thing this removes. -->
+Small projects frequently need to keep a database schema in sync, but pulling in a full ORM just for migrations is overkill. Manual SQL migrations are tedious and error‑prone, and existing tools often lack rollback support. Schemasplice removes that friction by diffing SQLite or Postgres schemas and emitting reversible SQL migrations in a few lines of code.
 
 ## Example
 
